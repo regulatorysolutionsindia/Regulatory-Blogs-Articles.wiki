@@ -26,6 +26,7 @@ Effective regulatory reporting facilitates:
 •	Resource Optimization: Enabling efficient allocation of resources during the approval process.
 
 ## Key Components of [Regulatory Reporting](https://regulatory-solutions-india.com/regulatory-strategy-report/)
+![Key Components of Regulatory Reporting](https://regulatory-solutions-india.com/wp-content/uploads/2025/01/Important-Elements-of-a-Regulatory-Strategy-Report.webp)
 A comprehensive regulatory reporting strategy consists of the following elements:
 1.	Product Type Identification
 Determine whether the product falls under medical devices, In Vitro Diagnostics (IVDs), cosmetics, or drugs, as each has distinct regulatory frameworks.
