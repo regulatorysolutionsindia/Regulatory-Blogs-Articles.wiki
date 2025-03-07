@@ -46,7 +46,8 @@ EPR registration remains valid as per the waste category:
 •	Battery waste: 5 years
 
 ## Benefits of EPR Registration!
-[Benefits of EPR Registration](https://regulatory-solutions-india.com/wp-content/uploads/2025/03/Benefits-of-Obtaining-EPR-Registration-1-768x729.webp)
+
+https://regulatory-solutions-india.com/wp-content/uploads/2025/03/Benefits-of-Obtaining-EPR-Registration-1-768x729.webp)
 
 Obtaining EPR registration in India offers several benefits:
 1. Legal Compliance
